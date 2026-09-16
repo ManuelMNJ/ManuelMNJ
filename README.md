@@ -26,15 +26,7 @@ Mi perfil técnico se orienta a la ingeniería de software completa, con una pre
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### Proyecto Destacado (En desarrollo)
-
-**Lockstrm**
-Aplicación Web Full Stack desarrollada como Trabajo de Fin de Grado (TFG). Este proyecto integra una arquitectura de microservicios (o monolito modular) utilizando el stack Java/Angular y despliegue mediante contenedores Docker.
-
-- **Repositorio:** [github.com/ManuelMNJ/Lockstrm](https://github.com/ManuelMNJ/Lockstrm.git)
-- **Tecnologías clave:** Angular, Java Spring Boot, Docker, MySQL.
-
 ### Información de Contacto
 
-- **Email:** manuelangelnietojimenez@gmail.com
+- **Email:** manuelnietojim@gmail.com
 - **LinkedIn:** www.linkedin.com/in/manuel-angel-nieto-jimenez
