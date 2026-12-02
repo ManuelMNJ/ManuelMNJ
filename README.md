@@ -1,32 +1,29 @@
-# Desarrollador Full Stack | Java & Angular
+# Manuel Ángel Nieto
 
-Actualmente finalizando el Grado Superior en **Desarrollo de Aplicaciones Web (DAW)**.
+**Desarrollador web · Aplicaciones y automatización**
 
-Mi perfil técnico se orienta a la ingeniería de software completa, con una preferencia marcada por el desarrollo **Frontend** y la experiencia de usuario, respaldada por una arquitectura sólida en **Backend**. Enfocado en la implementación de buenas prácticas, código limpio y la integración de flujos de trabajo DevOps (CI/CD) en proyectos académicos y personales.
+Desarrollo aplicaciones web y automatizo tareas repetitivas. Me gusta llevar una idea hasta una versión que se pueda usar, desde la interfaz y la lógica hasta las pruebas y el despliegue.
 
-### Stack Tecnológico
+## Proyectos que puedes probar
 
-**Frontend Development**
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+### CronoEspaña
 
-**Backend Architecture & Database**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+Creé un juego diario en el que ordenas siete hechos de la historia de España. Automaticé la publicación del reto para que cada día haya una partida nueva. El juego incluye un ranking para comparar resultados.
 
-**DevOps & Tools**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+[Jugar al reto de hoy](https://cronoespana.es/)
 
-### Información de Contacto
+### MiskDev
 
-- **Email:** manuelnietojim@gmail.com
-- **LinkedIn:** www.linkedin.com/in/manuel-angel-nieto-jimenez
+Mi portfolio de desarrollo web y automatización para negocios. Preparé una demo interactiva que muestra cómo una solicitud puede convertirse en un registro y un aviso, con datos ficticios.
+
+[Probar la demo de automatización](https://miskdev.com/#demo)
+
+## Tecnologías
+
+He trabajado con Java y Spring Boot en backend, y con JavaScript, TypeScript y Angular en frontend. Uso Git, Docker y CI/CD para validar y publicar cambios en mis proyectos.
+
+## Contacto
+
+Para hablar de una oportunidad de desarrollo o de un proyecto, puedes escribirme por LinkedIn.
+
+[LinkedIn](https://www.linkedin.com/in/manuel-angel-nieto-jimenez/) · [Portfolio de MiskDev](https://miskdev.com/)
