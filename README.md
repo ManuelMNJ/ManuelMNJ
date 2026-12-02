@@ -2,28 +2,30 @@
 
 **Desarrollador web · Aplicaciones y automatización**
 
-Desarrollo aplicaciones web y automatizo tareas repetitivas. Me gusta llevar una idea hasta una versión que se pueda usar, desde la interfaz y la lógica hasta las pruebas y el despliegue.
+Construyo aplicaciones web y automatizo tareas como registrar solicitudes, preparar informes o enviar avisos. Me gusta llevar los proyectos desde la interfaz hasta el despliegue y comprobar que el resultado funciona para quien lo usa.
+
+[Ver mi portfolio](https://miskdev.com/) · [Contactar por LinkedIn](https://www.linkedin.com/in/manuel-angel-nieto-jimenez/)
 
 ## Proyectos que puedes probar
 
-### CronoEspaña
+### CronoEspaña · Juego web diario
 
-Creé un juego diario en el que ordenas siete hechos de la historia de España. Automaticé la publicación del reto para que cada día haya una partida nueva. El juego incluye un ranking para comparar resultados.
+Un juego de historia en el que ordenas siete hechos por fecha. Diseñé la experiencia de juego y automaticé la publicación del reto diario. El ranking permite comparar resultados.
+
+<img src="https://miskdev.com/assets/img/crono/portada-escritorio.webp" alt="Portada de una edición de CronoEspaña con el calendario del reto y el botón para jugar" width="560">
 
 [Jugar al reto de hoy](https://cronoespana.es/)
 
-### MiskDev
+### MiskDev · Portfolio y automatización
 
-Mi portfolio de desarrollo web y automatización para negocios. Preparé una demo interactiva que muestra cómo una solicitud puede convertirse en un registro y un aviso, con datos ficticios.
+Mi web de desarrollo y automatización para negocios. La demo simula lo que pasa después de recibir una solicitud: se registra y se prepara un aviso. Incorporé pruebas de navegador para comprobar que la demo y la navegación siguen funcionando al hacer cambios.
 
-[Probar la demo de automatización](https://miskdev.com/#demo)
+[Probar la demo con datos ficticios](https://miskdev.com/#demo)
 
 ## Tecnologías
 
-He trabajado con Java y Spring Boot en backend, y con JavaScript, TypeScript y Angular en frontend. Uso Git, Docker y CI/CD para validar y publicar cambios en mis proyectos.
+He trabajado con **Java y Spring Boot** en backend y con **JavaScript, TypeScript y Angular** en frontend. Uso Git, Docker y CI/CD para validar y publicar cambios en mis proyectos.
 
-## Contacto
+## Hablemos
 
-Para hablar de una oportunidad de desarrollo o de un proyecto, puedes escribirme por LinkedIn.
-
-[LinkedIn](https://www.linkedin.com/in/manuel-angel-nieto-jimenez/) · [Portfolio de MiskDev](https://miskdev.com/)
+Si tu equipo busca a alguien para desarrollar una aplicación web o automatizar un proceso, cuéntame qué necesitáis por [LinkedIn](https://www.linkedin.com/in/manuel-angel-nieto-jimenez/).
